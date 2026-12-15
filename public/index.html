@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e3d34">
+  <title>ZİRAAT-İZ | Ürün güvenilirliği</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231e3d34'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='28' fill='%23e8b15a' font-family='Georgia'%3EZ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,520;9..144,640&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/app.css?v=11">
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="qr-dialog" aria-labelledby="qr-title">
+    <form method="dialog">
+      <h2 id="qr-title">Lot QR kodu</h2>
+      <img id="qr-image" alt="Lot QR kodu" width="280" height="280">
+      <p id="qr-caption" class="mono"></p>
+      <div class="actions">
+        <button type="button" class="button" id="qr-pdf">PDF'e dönüştür</button>
+        <button type="submit" class="button secondary">Kapat</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" hidden></div>
+  <script src="/app.js?v=16"></script>
+</body>
+</html>

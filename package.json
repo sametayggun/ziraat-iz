@@ -1,0 +1,30 @@
+{
+  "name": "ziraat-iz",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZİRAAT-İZ blockchain tabanlı tarımsal ürün takip ve güvenilirlik platformu",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node scripts/dev.js",
+    "chain": "hardhat node",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.js --network localhost"
+  },
+  "license": "ISC",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "ethers": "^6.15.0",
+    "express": "^5.2.1",
+    "pdfkit": "^0.17.2",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^3.1.0",
+    "hardhat": "^2.26.0"
+  }
+}
